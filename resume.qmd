@@ -1,9 +1,9 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Jensen Call's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# JENSEN CALL
+
 
 <div id="webaddress">
 <a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
@@ -13,11 +13,19 @@ Physicist, Mathematician, Cambridge professor.
 
 ## Currently
 
-Standing on the shoulders of giants
+Working on finishing a degree in computer science, and a minor in AI engineering
 
 ### Specialized in
 
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
+KEY SKILLS
+•	PROJECT MANAGEMENT
+•	ADMINSTRATIVE SKILLS
+•	FACILITATING TRAINING
+•	MANAGING FACEBOOK PAGES
+•	CANVA
+•	CREATING ENGAGING CONTENT
+•	PYTHON
+
 
 
 ### Research interests
@@ -27,61 +35,33 @@ Cooling, power series, optics, alchemy, planetary motions, apples.
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
-
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+Brigham Young University Idaho September 2021 – July 2023, April 2026 – Present
+Computer Science Major
+AI engineering Minor
+Graduation: Winter 2026
 
 
 
-## Awards
+## Experience
+January 29, 2024 - January 29, 2026
+Volunteer worker, Social Media Leader, Content Creator Specialist, Technology Specialist - Oklahoma City, Oklahoma
 
-`2012`
-President, *Royal Society*, London, UK
+Volunteered in the Oklahoma City, Oklahoma Mission, one of the largest missions in the United States for The Church of Jesus Christ of Latter-day Saints by both personnel and geographic area. Served as mission-wide Social Media Leader, delivering the following key accomplishments:
 
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
+•	Used administrative skills to develop multiple social media training materials
+•	Presented training materials to leadership council for approval three times
+•	Facilitated training for over 200 individuals on various occasions. 
+•	Refined large scale social media practices
+•	Supervised the creation of and created content utilizing Canva
+•	Presented six training courses on the creation of effective content for social media pages using Canva
+•	Supervised content creation teams
+•	Managed and monitored three Facebook pages, each with over 5k followers, the largest of which had over 40k followers and thousands of engagements a day
+•	Reviewed and approved content for three Facebook pages
+•	Scheduled social media posts
+•	Used effective funneling techniques to increase applicants on our forms
+•	Used project management skills to go from the project proposal through deployment and improvement
+•	Made and kept appointments using Calander management skills to maintain reliability.
+•	Trained every incoming missionary in proper technology use and social media usage, totaling about 100 new missionaries
 
 
 <!-- ### Footer
