@@ -15,9 +15,8 @@ title: Jensen Call's Resume
 
 Working on finishing a degree in computer science, and a minor in AI engineering
 
-### Specialized in
+### Key Skills
 
-KEY SKILLS
 •	PROJECT MANAGEMENT
 •	ADMINSTRATIVE SKILLS
 •	FACILITATING TRAINING
@@ -25,12 +24,6 @@ KEY SKILLS
 •	CANVA
 •	CREATING ENGAGING CONTENT
 •	PYTHON
-
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
 
 
 ## Education
